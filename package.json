@@ -1,0 +1,21 @@
+{
+  "name": "college-email-scraper",
+  "version": "1.0.0",
+  "description": "Scrapes engineering college websites to extract official email contacts",
+  "main": "scrape_college_emails.js",
+  "scripts": {
+    "start": "node scrape_college_emails.js",
+    "scrape": "node scrape_college_emails.js comedk_colleges_contacts.xlsx"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "exceljs": "^4.4.0",
+    "puppeteer": "^21.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
